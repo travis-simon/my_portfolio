@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">My Portfolio</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#hero">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#about">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#project">Project</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- hero section -->
+<section id="hero" class="hero d-flex align-items-center text-center text-white">
+    <div class="container">
+       <img src="image/travis 2.jpg" class="rounded-circle mb-3" alt="profile picture" width="200" height="200">
+       <h1>Hello, I am <span class="text-warning">Travis</span></h1>
+       <p class="lead">A Certified Tested and Trusted Web Developer</p>
+       <a href="#projects" class="btn btn-warning btn-lg">View My Project</a>
+    </div>
+</section>
+
+<!-- about section -->
+ <section id="about" class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-3">About</h2>
+    
+        <div class="row text-items-center">
+            <div class="col-md-6">
+                <img src="image/travis 2.jpg" alt="profile picture" class="img-fluid rounded mb-3" width="200" height="300">
+            </div>
+            <div class="col-md-6">
+                <p>I'm Travis, a creative and passionate web developer, and a gamer, I also love watching football and building website. I enjoy learning, creating and expressing myself through coding.</p>
+            </div>
+
+        </div>
+    </div>
+ </section>
+
+    <!-- Project section -->
+     <section id="Project" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-3">My Project</h2>
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <div class="card">
+                        <img src="image/WhatsApp Image 2025-10-06 at 11.16.10_366369e9.jpg" class="card-img-top" alt="project 1" height="300px">
+                        <div class="card-body">
+                            <h5 class="card-title"> Project 1=</h5>
+                            <p class="card-text">My projects showcase my passion for web development and creativity in design. I’ve worked on several websites, including blogs and news pages, where I focused on creating clean layouts, smooth navigation, and responsive designs. Each project has helped me strengthen my coding skills and gain hands-on experience turning ideas into real, working web pages.</p>
+                            <a href="#" class="btn btn-primary">View Project</a>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <div class="card">
+                        <img src="image/coding.jpeg" class="card-img-top" alt="project 2" height="300px">
+                        <div class="card-body">
+                            <h5 class="card-title"> Project 2=</h5>
+                            <p class="card-text">I’ve created different projects that show what I’ve learned and what I can do. Some of them include football news pages, highlight sections, and personal portfolio designs. Every project I make teaches me something new — from using HTML and CSS to improving how I present my work online.</p>
+                            <a href="#" class="btn btn-primary">View Project</a>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <div class="card">
+                        <img src="image/coding-2.jpg" class="card-img-top" alt="project 3" height="300px">
+                        <div class="card-body">
+                            <h5 class="card-title"> Project 3=</h5>
+                            <p class="card-text">Each project I build reflects my growth and passion for web design. I love turning ideas into something people can see and interact with. From sports blogs to creative layouts, my projects show the effort I put into learning and improving with every step. They’re not just websites — they’re pieces of my journey as a developer.</p>
+                            <a href="#" class="btn btn-primary">View Project</a>
+
+                        </div>
+                    </div>
+                </div>
+        </div>
+    </section>
+        
+        <!-- contact section -->
+         <section id="contacts" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="text-center mb-3">Contact Me</h2>
+                <form>
+                    <div class="mb-3">
+                        <label for="email" class="form label">Email</label>
+                        <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea class="form-control" id="message" rows="4" placeholder="Enter your message" required></textarea>
+
+                    </div>
+                    <button type="submit" class="btn btn-primary">submit</button>
+                    </form>  
+
+            </div>
+         </section>
+
+     <!-- footer -->
+      <footer class="text-center mt-4 text-dark footer position-realative">
+        <p>&copy; 2025 My portfolio All right reserved</p>
+      </footer>
+
+      <!-- bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>

@@ -1,0 +1,48 @@
+/* navbar */
+.body{
+    font-family: sans-serif;
+    text-align: 1.6;
+    line-height: 1.6;
+    margin: 0%;
+}
+
+.hero{
+    /* padding-top: 100; */
+    background: url('https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExejh5bTB5dXQ4NXVyZnI3ejN3eHdmYXlwM2NudWZ4MXdjYnNyNG5ybSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/TxVVB6PfWMjE4/giphy.gif'),linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)) no-repeat center center/cover;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.hero h1{
+    font-size: 2.5rem;
+}
+
+.about{
+width: 100%;
+height: auto;
+border-radius: 50%;
+margin-left: 10px;
+margin-left: 10px;
+}
+
+
+.hero p{
+    font-size: 1.2rem;
+    color: #f1f1f1;
+}
+
+
+/* responsive design */
+@media (min-width: 768px){
+    .hero h1{
+        font-size: 2rem;
+    }
+    .hero p{
+        font-size: 1rem;
+    }
+}
+
+
+
